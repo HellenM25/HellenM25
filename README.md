@@ -1,6 +1,6 @@
 # Hello, I'm Hellen M. 
 
-### Data Analyst | Healthcare Analytics | Life Sciences
+### Data Analyst | Healthcare Analytics
 
 I am a science professional with a Master of Science in Molecular Biology and a Bachelor of Science in Biology, with experience in laboratory research, quality control, and scientific data analysis.
 
